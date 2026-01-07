@@ -11,7 +11,7 @@ import os
 
 recognizer = sr.Recognizer()
 engine = pyttsx3.init()
-newsapi = "39ded2c678bf487993833e63a66b4eb4"
+newsapi = ""
 
 def speak_old(text):
     engine.say(text)
@@ -36,7 +36,7 @@ def speak(text):
 
 def aiProcess(command):
     client = genai.Client(
-        api_key="AIzaSyD136HqHxR4VbtnKvtGtt1y0EZm3DUY9ek",
+        api_key="",
     )
     response = client.models.generate_content(
         model= "gemini-2.5-flash",
@@ -105,3 +105,4 @@ if __name__  == "__main__":
 
         except Exception as e:
             print(f"Google error: {e}")
+
