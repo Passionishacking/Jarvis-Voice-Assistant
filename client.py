@@ -2,7 +2,7 @@ from google import genai
 from google.genai import types as genai_types
 
 client = genai.Client(
-    api_key="AIzaSyD136HqHxR4VbtnKvtGtt1y0EZm3DUY9ek",
+    api_key="",
 )
 
 try:
